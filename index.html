@@ -3,13 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ZILBER PROD — הפקה, מיקס ומאסטרינג</title>
-  <meta name="description" content="ZILBER PROD — מפיק מוזיקלי ומהנדס מיקס ומאסטרינג. סאונד פרימיום, מהפקה והקלטה ועד מיקס ומאסטרינג מלא לאלבומים.">
+  <title>אולפן הקלטות, מיקס ומאסטרינג בהוד השרון | ZILBER PROD</title>
+  <meta name="description" content="יובל זילברשטיין, מפיק מוזיקלי בהוד השרון. הפקה, הקלטה, מיקס ומאסטרינג לסינגלים ולאלבומים.">
+  <link rel="canonical" href="https://zilberprod.com/">
   <meta name="theme-color" content="#0a0b0d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@200;300;400;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <!-- loads the first photo early; keep in step with images.hero in data.js -->
+  <link rel="preload" as="image" href="assets/hero.webp" type="image/webp">
+
+  <!-- icon and link preview (WhatsApp, Instagram DM, Facebook) -->
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  <meta property="og:url" content="https://zilberprod.com/">
+  <meta property="og:title" content="ZILBER PROD · אולפן בהוד השרון">
+  <meta property="og:description" content="הפקה, הקלטה, מיקס ומאסטרינג.">
+  <meta property="og:image" content="https://zilberprod.com/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- business details for Google; update here if the phone or services change -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "@id": "https://zilberprod.com/#business",
+    "name": "Zilber Prod",
+    "alternateName": "ZILBER PROD",
+    "description": "אולפן הקלטות, הפקה מוזיקלית, מיקס ומאסטרינג בהוד השרון.",
+    "url": "https://zilberprod.com/",
+    "telephone": "+972-54-395-6998",
+    "image": "https://zilberprod.com/assets/hero.jpg",
+    "logo": "https://zilberprod.com/assets/logo-white.png",
+    "address": { "@type": "PostalAddress", "addressLocality": "הוד השרון", "addressCountry": "IL" },
+    "areaServed": ["הוד השרון", "כפר סבא", "רעננה", "הרצליה"],
+    "founder": { "@type": "Person", "name": "יובל זילברשטיין", "alternateName": "Yuval Zilbershtein" },
+    "sameAs": ["https://www.instagram.com/yuval_zilbershtein/"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "שירותים",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "הפקה מוזיקלית" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "הקלטות" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "מיקס" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "מאסטרינג" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "שיעורי מיקס אחד על אחד" } }
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
 
@@ -38,9 +85,12 @@
     <section class="hero" id="hero">
       <div class="hero__bg" data-img="hero"></div>
       <div class="hero__inner">
-        <img class="hero__logo" src="assets/logo-white.png" alt="ZILBER PROD" width="848" height="544">
+        <picture>
+          <source srcset="assets/logo-white.webp" type="image/webp">
+          <img class="hero__logo" src="assets/logo-white.png" alt="ZILBER PROD" width="848" height="544">
+        </picture>
         <p class="hero__role latin">YUVAL ZILBERSHTEIN</p>
-        <p class="hero__sub">הפקה &nbsp;·&nbsp; מיקס &nbsp;·&nbsp; מאסטרינג</p>
+        <p class="hero__sub">הפקה &nbsp;·&nbsp; מיקס &nbsp;·&nbsp; מאסטרינג<br>הוד השרון</p>
       </div>
       <a href="#about" class="hero__scroll" aria-label="גלול למטה"><span></span></a>
     </section>
@@ -60,6 +110,10 @@
             <p>
               מעבר לעבודה עם לקוחות, אני מעביר שיעורי מיקס אישיים, אחד על אחד,
               כדי לעזור למפיקים אחרים לקחת את המלאכה שלהם צעד קדימה.
+            </p>
+            <p>
+              האולפן נמצא בהוד השרון, קרוב לכפר סבא, רעננה והרצליה.
+              בין האמנים שעבדתי איתם: איתי עברון, אפרת גוש, גוזי, חמישה לאחת, יאיר קליין, מור רום, נדי ועדי נוי.
             </p>
           </div>
         </div>
@@ -100,7 +154,7 @@
             מפגשים אישיים למפיקים שרוצים להעלות רמה: עבודה על הפרויקטים שלכם,
             שיטות עבודה, החלטות מיקס, ואוזן שמתחדדת.
           </p>
-          <a class="btn reveal" data-contact="whatsapp" href="#contact">לתיאום שיעור</a>
+          <a class="btn reveal" data-contact="whatsapp" href="https://wa.me/972543956998">לתיאום שיעור</a>
         </div>
         <div class="about__portrait reveal" data-img="lessons"></div>
       </div>
@@ -109,10 +163,11 @@
     <!-- Contact -->
     <section class="contact section" id="contact">
       <p class="eyebrow reveal"><span class="latin">05</span> יצירת קשר</p>
-      <a class="contact__phone latin reveal" data-contact="phone" href="#">—</a>
+      <!-- these links also live in data.js; change both -->
+      <a class="contact__phone latin reveal" data-contact="phone" href="tel:+972543956998">054-395-6998</a>
       <ul class="contact__links reveal">
-        <li><a data-contact="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a data-contact="instagram" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a data-contact="whatsapp" href="https://wa.me/972543956998" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a data-contact="instagram" href="https://www.instagram.com/yuval_zilbershtein/" target="_blank" rel="noopener">Instagram</a></li>
         <li><a data-contact="spotify" target="_blank" rel="noopener">Spotify</a></li>
         <li><a data-contact="youtube" target="_blank" rel="noopener">YouTube</a></li>
         <li><a data-contact="email" target="_blank" rel="noopener">Email</a></li>
