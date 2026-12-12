@@ -6,7 +6,7 @@
   // Full-bleed images (fall back to the dark placeholder when empty)
   $$("[data-img]").forEach(el => {
     const src = images[el.dataset.img];
-    if (src) el.style.backgroundImage = `url("${src}")`;
+    if (src) el.dataset.bg = src;
   });
 
   // Contact links
@@ -26,7 +26,7 @@
     const card = document.createElement("article");
     card.className = "card reveal";
     card.style.cssText = `--h:${200 + (i * 17) % 40};--a:${120 + (i * 47) % 90}deg;--x:${20 + (i * 23) % 60}%;--y:${10 + (i * 31) % 60}%;transition-delay:${(i % 3) * 0.12}s`;
-    const img = p.cover ? ` style="background-image:url('${p.cover}')"` : "";
+    const img = p.cover ? ` data-bg="${p.cover}"` : "";
     const listen = p.link ? `<a class="listen latin" href="${p.link}" target="_blank" rel="noopener">LISTEN</a>` : "";
     card.innerHTML = `
       <div class="card__img"${img}></div>
@@ -38,6 +38,13 @@
       </div>`;
     grid.appendChild(card);
   });
+
+  // Load each picture only when it is about to be seen (the hero loads right away)
+  const setBg = el => { el.style.backgroundImage = `url("${el.dataset.bg}")`; };
+  const lazy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { setBg(e.target); lazy.unobserve(e.target); }
+  }), { rootMargin: "400px 0px" });
+  $$("[data-bg]").forEach(el => el.dataset.img === "hero" ? setBg(el) : lazy.observe(el));
 
   // Menu
   const btn = $(".menu-btn"), menu = $("#menu");
