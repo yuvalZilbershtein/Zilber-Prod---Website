@@ -23,7 +23,7 @@ window.SITE = {
   //   role : what you did on it
   // NOTE: same Samply link used for every "link" below — swap in per-track links if you have them.
   projects: [
-    { title: "מצלמות", artist: "איתי עברון", role: "הפקה ומיקס", year: "", cover: "assets/covers/c01-cows.webp", link: samplyLink },
+    { title: "מצלמות", artist: "איתי עברון", role: "הפקה, מיקס ומאסטרינג", year: "", cover: "assets/covers/c01-cows.webp", link: samplyLink },
     { title: "תמונות (איפי)", artist: "איתי עברון", role: "מיקס ומאסטרינג", year: "בקרוב", cover: "assets/covers/c02-contact-sheet.webp", link: "" },
     { title: "לחזור כבר הביתה", artist: "אפרת גוש", role: "מיקס ומאסטרינג", year: "", cover: "assets/covers/c03-lachzor-kvar-habaita.webp", link: samplyLink },
     { title: "מחפש אהבה", artist: "גוזי", role: "מיקס ומאסטרינג", year: "", cover: "assets/covers/c04-mechapes-ahava.webp", link: samplyLink },
